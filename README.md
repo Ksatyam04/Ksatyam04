@@ -1,26 +1,14 @@
-# Satyam Kumar 📊
+# Satyam Kumar
 
-I'm a data analyst and Python developer passionate about transforming messy data into actionable insights and intelligent systems.
-I've built end-to-end projects — from AI-powered PDF parsers and electricity bill analyzers to BI dashboards covering 750+ IPL matches and a book recommendation engine processing 200K+ records.
-My stack: Python, SQL, Power BI, Pandas, Plotly, Streamlit, SQLite, Git.
+I build software around data quality, reliable workflows, industrial signals and evidence retrieval.
 
----
+[Open ISHU, my interactive engineering portfolio](https://ksatyam04.github.io/ishu-ai/) · [View the ISHU source](https://github.com/Ksatyam04/ishu-ai)
 
-## 🧰 Analytics & Technical Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+| Project | Engineering focus |
+| --- | --- |
+| [CommerceIQ](https://github.com/Ksatyam04/commerceiq) | Commerce data ingestion, validation and reproducible analytics |
+| [OpsLedger](https://github.com/Ksatyam04/opsledger) | PostgreSQL-backed approvals, audit history and reliable delivery |
+| [Sentinel Signals](https://github.com/Ksatyam04/sentinel-signals) | Industrial sensor analysis, model evaluation and recorded replay |
+| [EvidenceOS](https://github.com/Ksatyam04/evidenceos) | Document retrieval, provenance and evidence-backed answers |
 
----
-
-## 📊 GitHub Activity
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ksatyam04&show_icons=true&theme=default&hide_border=true&cache_seconds=1800)
-
----
-
-I focus on data cleaning, SQL-based analysis, and building practical
-data-backed systems such as inventory management and recommendation engines.
+The repositories document which workflows are implemented, what was tested and what remains in development. ISHU links to public source and verification evidence.
