@@ -12,3 +12,9 @@ I build software around data quality, reliable workflows, industrial signals and
 | [EvidenceOS](https://github.com/Ksatyam04/evidenceos) | Document retrieval, provenance and evidence-backed answers |
 
 The repositories document which workflows are implemented, what was tested and what remains in development. ISHU links to public source and verification evidence.
+
+## Interactive demos
+
+- [BookWise](https://ksatyam04.github.io/Book-wise-Book-recommender-system-/) — Explore recommendations and keep a browser-local reading list.
+- [BillSense](https://ksatyam04.github.io/BillSense-AI-Electricity-Bill-Analyser/) — Compare electricity usage scenarios under fictional tariffs.
+- [Office & Inventory Management](https://ksatyam04.github.io/Office-and-Inventory-managenent-system/) — Record stock movements and inspect reorder status.
