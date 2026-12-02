@@ -1,5 +1,7 @@
 # Satyam Kumar
 
+I completed a B.Tech in Electronics and Communications Engineering at MSIT, with a formal minor in Machine Learning and Data Analytics. My experience includes about four months of software development and a previous UX/UI engineering internship.
+
 I build software around data quality, reliable workflows, industrial signals and evidence retrieval.
 
 [Open ISHU, my interactive engineering portfolio](https://ksatyam04.github.io/ishu-ai/) · [View the ISHU source](https://github.com/Ksatyam04/ishu-ai)
@@ -16,5 +18,5 @@ The repositories document which workflows are implemented, what was tested and w
 ## Interactive demos
 
 - [BookWise](https://ksatyam04.github.io/Book-wise-Book-recommender-system-/) — Explore recommendations and keep a browser-local reading list.
-- [BillSense](https://ksatyam04.github.io/BillSense-AI-Electricity-Bill-Analyser/) — Compare electricity usage scenarios under fictional tariffs.
+- [BillSense](https://ksatyam04.github.io/BillSense-AI-Electricity-Bill-Analyser/) — Compare usage scenarios and itemize a synthetic bill under fictional tariffs.
 - [Office & Inventory Management](https://ksatyam04.github.io/Office-and-Inventory-managenent-system/) — Record stock movements and inspect reorder status.
